@@ -1,5 +1,11 @@
 [
     {
+        "date": "2026-02-14",
+        "category": "Entertainment",
+        "amount": 2000.0,
+        "note": "Birthday Party"
+    },
+    {
         "date": "2026-09-06",
         "category": "College Fee",
         "amount": 1000.0,
@@ -9,19 +15,19 @@
         "date": "2026-09-18",
         "category": "Medical",
         "amount": 500.0,
-        "note": "Admitted to hospital"
+        "note": "Admitted to Hospital"
     },
     {
         "date": "2026-10-05",
         "category": "Birthday",
-        "amount": 2000.0,
-        "note": "Birthday Party"
+        "amount": 2500.0,
+        "note": "My Birthday Party"
     },
     {
         "date": "2026-10-25",
         "category": "Food",
         "amount": 1500.0,
-        "note": "Daily Grocery"
+        "note": "Grocery"
     },
     {
         "date": "2026-10-16",
