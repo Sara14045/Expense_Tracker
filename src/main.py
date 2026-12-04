@@ -1,5 +1,5 @@
-from tracker import run
+from console import start
 
-# Start the tracker when this file is run directly.
+# Start the program when Python runs this file.
 if __name__ == "__main__":
-    run()
+    start()
