@@ -1,20 +1,28 @@
-# Expense Tracker
+# Spending Log
 
-A Python console program for entering, printing, and saving expenses. It uses Python 3.7 or newer and comes with everything it needs.
+This is the revised file-based version of the expense tracker. The shared Python modules use the same names as the final project.
 
-From this folder, run `python src/main.py`. If your computer uses `python3`, run `python3 src/main.py`.
+## Run
 
-| File | Job |
+From this folder, run `python src/main.py` with Python 3.7 or newer. The program uses the Python standard library.
+
+| Letter | Action |
 | --- | --- |
-| `src/main.py` | Starts the program. |
-| `src/tracker.py` | Shows the choices and calls the right function. |
-| `src/records.py` | Enters, prints, and filters expenses. |
-| `src/storage.py` | Saves and opens JSON files and exports CSV. |
+| A | Add an expense with a date, category, amount, and optional note. |
+| L | List current expenses and display their total. |
+| F | Filter by date range, category, or both. |
+| S | Save the current list to a JSON file. |
+| O | Open a JSON file and replace the current list. |
+| C | Export the current list to a CSV file. |
+| Q | Quit. Save first to keep your changes. |
 
-Choose **1** to add an expense and **2** to print the current list. Enter dates as `YYYY-MM-DD` and amounts such as `12.50`. The note is optional.
+Use YYYY-MM-DD for dates. The date limits include both endpoints. Leave a filter blank to skip it. Category matching ignores capitalization.
 
-Choose **3** to filter. Leave a field blank to skip that limit. You can filter by category, either date, or both dates and a category together. The date limits include the days you enter. Category matching ignores capital letters.
+Use O and enter `expenses.json` to open the included expenses. Open `expenses.csv` in a spreadsheet program. To preserve the included data files, choose a different filename when saving or exporting.
 
-Choose **4** and enter a filename such as `expenses.json` to save. Choose **5** and enter the same filename to reopen it. Opening a file replaces the current list, so save any changes first. Saving to an existing filename replaces that file.
+## Project files
 
-Choose **6** and enter a filename such as `expenses.csv` to export the full list. Open that file in Excel. Choose **7** to exit. The program starts with an empty list each time.
+- `src/main.py` starts the program.
+- `src/console.py` handles the menu, prompts, and output.
+- `src/spending_book.py` validates, stores, and filters expenses.
+- `src/local_files.py` reads and writes JSON and exports CSV.
