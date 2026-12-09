@@ -1,3 +1,4 @@
+# Import the file functions and the expense class.
 from local_files import read_list, write_list, write_spreadsheet
 from spending_book import SpendingBook
 
@@ -7,6 +8,7 @@ def print_rows(rows):
         print("There are no expenses to show.")
         return
 
+    # Start the total at zero.
     total = 0
     for row in rows:
         # Round the display to two places, like the amount on a receipt.
@@ -17,6 +19,7 @@ def print_rows(rows):
 
 
 def ask_for_expense(book):
+    # Ask for the four fields of an expense.
     day = input("Day (YYYY-MM-DD): ").strip()
     group = input("Category: ").strip()
     amount = input("Cost: ").strip()
@@ -32,6 +35,7 @@ def ask_for_expense(book):
 
 
 def ask_for_filter(book):
+    # Leave a filter blank to skip it.
     first = input("First day (blank for any): ").strip()
     last = input("Last day (blank for any): ").strip()
     group = input("Category (blank for any): ").strip()
@@ -46,11 +50,13 @@ def ask_for_filter(book):
 
 
 def save_book(book):
+    # Ask where to save the current list.
     filename = input("Name of JSON file: ").strip()
     write_list(filename, book.rows)
 
 
 def open_book(book):
+    # Ask which saved list to open.
     filename = input("Name of JSON file: ").strip()
     rows = read_list(filename)
 
@@ -61,8 +67,10 @@ def open_book(book):
 
 
 def start():
+    # Start with an empty list of expenses.
     book = SpendingBook()
 
+    # Show the menu until the user quits.
     while True:
         print("\nSpending Log")
         print("A Add a cost     L List costs     F Find costs")
@@ -70,6 +78,7 @@ def start():
         print("Q Quit")
         action = input("Enter a letter: ").strip().lower()
 
+        # Run the option that matches the letter.
         if action == "a":
             ask_for_expense(book)
         elif action == "l":
@@ -81,6 +90,7 @@ def start():
         elif action == "o":
             open_book(book)
         elif action == "c":
+            # Ask where to save the CSV file.
             filename = input("Name of CSV file: ").strip()
             write_spreadsheet(filename, book.rows)
         elif action == "q":
