@@ -1,6 +1,6 @@
-# Spending Log
+# Expense Tracker
 
-This is the revised file-based version of the expense tracker. The shared Python modules use the same names as the final project.
+Enter, print, and filter expenses from the console. Save or open a JSON file, or export the current list to CSV for Excel.
 
 ## Run
 
